@@ -1,2 +1,4 @@
 # WomenSafe-Smart-Women-Safety-App
 WomenSafe – Smart Women Safety and Emergency Assistance App
+Women may face unsafe situations while travelling, studying, working or in public spaces. In an emergency, contacting trusted people and sharing an accurate location quickly can be difficult. WomenSafe is proposed as a simple digital safety and emergency assistance app that helps users send an SOS alert, share their live location with trusted contacts and find relevant emergency support.
+Women’s safety is an important community issue because people should be able to travel, study and work with greater confidence. Quick access to trusted contacts and emergency support can reduce delays in asking for help. The project also promotes awareness of responsible technology, privacy and the need for safer public spaces.
